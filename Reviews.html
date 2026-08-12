@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews</title>
+    <link rel="stylesheet" href="style.css">
+     <style>
+        body{
+            background-image: url(https://i.ytimg.com/vi/x2AN21ioGJI/maxresdefault.jpg);
+        }
+    </style>
+</head>
+<body>
+ <header>
+
+         <div >
+            <h2>MOVIE<span style="color:red;">VERSE</span></h2>
+         </div>
+         <div id="A">
+             <a style=" color:black;margin-left: 15px;margin-right: 15px;text-decoration: none;" href="index.html">Home</a>
+              <!-- <a style="color: black;margin-left: 15px;margin-right: 15px;text-decoration: none;" href="Reviews.html">Reviews</a> -->
+               <a style="color: black;margin-left: 15px;margin-right: 15px;text-decoration: none;" href="Contact.html">Contact</a>
+         </div>
+        
+    </header>
+
+
+<br><br>\<br>
+
+     <h3 style="font-size: 30px;color: rgb(252, 250, 250);text-align: center;margin-top: 30px;">Reviews</h3><br><br><br>
+
+     <div id="form-div">
+      <form id="myForm">
+
+        
+         <label>Choose Movie:</label> <br>
+<select id="movie"> 
+    <option>Interstellar</option>
+    <option>Batman</option>
+    <option>Titanic</option>
+    <option>Dune</option>
+    <option>Avatar</option>
+</select>
+<br>
+
+<label>How did you feel about the movie?</label>
+
+<select id="feeling">
+    <option>😍 Loved it</option>
+    <option>😊 Enjoyed it</option>
+    <option>😐 It was okay</option>
+    <option>😢 Not my favorite</option>
+</select>
+
+        <label>Comment</label>
+        <textarea
+          rows="4"
+          placeholder="Write your Comment about Movies"
+          id="comment"
+        ></textarea>
+      
+        <input type="submit" value="Submit" id="submitBtn" />
+      </form>
+
+      <div
+        style="
+          width: 450px;
+          height: 160px;
+          border: 2px solid black;
+          border-radius: 5px;
+          background-color: #ececec;
+        "
+      >
+        <p
+          style="
+            font-weight: bold;
+            font-size: 21px;
+            margin-top: 0px;
+            background-color: red;
+            color: white;
+            padding: 5px;
+            text-align: center;
+          "
+        >
+          Thanks
+        </p>
+        <p
+          id="Thanks"
+          style="
+            font-size: 18px;
+            font-weight: bold;
+            padding-left: 10px;
+            margin-top: 5px;
+          "
+        ></p>
+      </div>
+    </div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
